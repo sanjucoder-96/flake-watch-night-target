@@ -1,0 +1,12 @@
+{
+  "name": "flake-watch-night-target",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Test suites with real order-dependent failures for Flake Watch's night shift.",
+  "dependencies": {
+    "dayjs": "1.11.23",
+    "semver": "7.8.6",
+    "slugify": "1.6.6"
+  }
+}
